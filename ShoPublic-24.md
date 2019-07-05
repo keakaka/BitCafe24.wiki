@@ -69,7 +69,7 @@
 
 
 ## Database Model
-![alt_text](https://github.com/keakaka/BitCafe24/blob/master/ERD/%EB%B0%95%ED%95%84_shopERD.PNG?raw=true)
+![alt_text](https://github.com/keakaka/BitCafe24/blob/master/ERD/shoPublic24.PNG?raw=true)
 
 ## 예상 암호화 방식
 
